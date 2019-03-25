@@ -10,6 +10,7 @@ BigData Mining Steps
 
 # Hadoop
 HadoopStructure
+
 ![Hadoop](https://github.com/FreedomHappy/BigData_Mining_and_Analysis/blob/master/WikiPicture/Hadoop.png)
 
 BigData Structure Compare
