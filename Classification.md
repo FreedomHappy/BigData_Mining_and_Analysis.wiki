@@ -5,7 +5,7 @@
 linear separable 
 
 (1) 
-a simple case——two-class problem,data set (![][X_i],![][y_i]), ![][X_i] is the set of training tuples and ![][y_i_epsilon]
+a simple case—two-class problem,data set (![][X_i],![][y_i]), ![][X_i] is the set of training tuples and ![][y_i_epsilon]
 
 training tuples are 2-D
 A separating hyperplane is written as
