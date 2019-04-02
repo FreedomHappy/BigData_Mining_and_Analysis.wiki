@@ -28,6 +28,7 @@ combine the H1 and H2:
 
 
 (2) optimize the MMH with Lagrange mutiplier
+[Lagrange mutiplier](https://en.wikipedia.org/wiki/Lagrange_multiplier)
 
 
 [X_i]: https://latex.codecogs.com/gif.latex?X_i
@@ -45,4 +46,8 @@ combine the H1 and H2:
 linear inseparable
 
 attach
-references  [机器学习之支持向量机算法-csdn](https://blog.csdn.net/woaixuexihhh/article/details/84699647)
+
+references  
+[机器学习之支持向量机算法-csdn](https://blog.csdn.net/woaixuexihhh/article/details/84699647)
+
+[SVM (Support Vector Machine) — Theory](https://medium.com/machine-learning-101/chapter-2-svm-support-vector-machine-theory-f0812effc72)
