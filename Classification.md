@@ -27,8 +27,7 @@ combine the H1 and H2:
   ![][H1_H2] 
 
 
-(2) optimize the MMH with Lagrange mutiplier
-[Lagrange mutiplier](https://en.wikipedia.org/wiki/Lagrange_multiplier)
+(2) optimize the MMH with Lagrange mutiplier - [Lagrange mutiplier](https://en.wikipedia.org/wiki/Lagrange_multiplier)
 
 
 [X_i]: https://latex.codecogs.com/gif.latex?X_i
